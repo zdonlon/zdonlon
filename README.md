@@ -16,6 +16,7 @@ Web3 研究者 / 独立开发者。关注链上机会、AI 视频创作和网页
 | 节气消消乐 | 二十四节气主题三层消除小游戏，共 24 关，一关一节气，单文件版 | [在线玩](https://zdonlon.github.io/jieqi-xiaoxiaole/) · [源码](https://github.com/zdonlon/jieqi-xiaoxiaole) |
 | 狐狸快跑 | 休闲无尽跑酷小游戏，二段跳、下蹲躲飞鸟、收集金币，单文件版 | [在线玩](https://zdonlon.github.io/huli-kuaipao/) · [源码](https://github.com/zdonlon/huli-kuaipao) |
 | Muse Skills 合集 | 自用 AI Agent 技能：代码审查、配音工作流、快讯查询、画面贴字等 7 个 | [仓库](https://github.com/zdonlon/muse-skills) |
+| 新闻事件走势判断框架 | 事件驱动的美股/加密货币判断方法：核事件、传导链、预期差、固定输出格式 | [仓库](https://github.com/zdonlon/event-driven-market-framework) |
 
 ## 技术栈
 
