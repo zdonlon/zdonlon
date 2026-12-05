@@ -24,4 +24,4 @@ Web3 研究者 / 独立开发者。关注链上机会、AI 视频创作和网页
 
 ## 联系
 
-- X / Twitter：[@lumao168](https://x.com/lumao168)
+- X / Twitter：[@oxdongfeng](https://x.com/oxdongfeng)
