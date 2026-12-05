@@ -14,7 +14,7 @@ Web3 研究者 / 独立开发者。关注链上机会、AI 视频创作和网页
 | 项目 | 说明 | 链接 |
 | --- | --- | --- |
 | 节气消消乐 | 二十四节气主题三层消除小游戏，共 24 关，一关一节气，单文件版 | [在线玩](https://zdonlon.github.io/jieqi-xiaoxiaole/) · [源码](https://github.com/zdonlon/jieqi-xiaoxiaole) |
-| 狐狸快跑 | 休闲跑酷网页小游戏 | 整理中 |
+| 狐狸快跑 | 休闲无尽跑酷小游戏，二段跳、下蹲躲飞鸟、收集金币，单文件版 | [在线玩](https://zdonlon.github.io/huli-kuaipao/) · [源码](https://github.com/zdonlon/huli-kuaipao) |
 
 ## 技术栈
 
